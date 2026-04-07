@@ -1,7 +1,6 @@
-
 # Malaria Outbreak Event App
 
-By shepherd maverudze shepmave@gmail.com
+By Shepherd Maverudze
 
 This project is a React-based web application built for a DHIS2 technical assessment. It connects to a local DHIS2 instance, dynamically fetches event program metadata, renders a data entry form, allows users to select an organisation unit, and submits event data directly into DHIS2.
 
@@ -11,7 +10,7 @@ This project is a React-based web application built for a DHIS2 technical assess
 - Dynamically renders form fields based on DHIS2 data elements
 - Allows organisation unit selection
 - Submits event data directly to DHIS2
-- Data entered in the React app is visible in DHIS2
+- Data entered in the React app is visible in DHIS2 Event Reports
 
 ## Tech Stack
 
@@ -27,14 +26,17 @@ This project is a React-based web application built for a DHIS2 technical assess
 A local DHIS2 instance was run using Docker.
 
 ### Docker services used
+
 - `dhis2/core:2.40.6`
 - `postgis/postgis:12-3.3`
 
 ### Local access
+
 - DHIS2: `http://localhost:8080`
 - React app: `http://localhost:5173`
 
 ### DHIS2 configuration completed
+
 A simple **Event Program** named **Malaria Outbreak Event** was configured in DHIS2 with the following fields:
 
 - Name (Text)
@@ -43,13 +45,20 @@ A simple **Event Program** named **Malaria Outbreak Event** was configured in DH
 - Fever (Yes/No)
 - Headache (Yes/No)
 
-Organisation units used:
+### Organisation units used
+
 - Harare Province
 - Bulawayo Province
+
+### DHIS2 identifiers used in the demo
+
+- Program ID: `eI7JA3Wqxll`
+- Program Stage ID: `upUpKHm4vkU`
 
 ## React App Setup
 
 ### 1. Clone the repository
+
 ```bash
-git clone <your-github-repo-link>
+git clone https://github.com/maverudze/malaria-react-app.git
 cd malaria-react-app
